@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mini Games Arcade</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+  <header>
+    <h1>Mini Games Arcade</h1>
+    <p class="subtitle">Pumili ng laro at mag-enjoy!</p>
+    <button id="music">🔊 Music: On</button>
+  </header>
+
+  <!-- MENU: choices sa dula -->
+  <nav class="menu" id="menu" aria-label="Choose a game">
+    <article class="card">
+      <h2>Snake</h2>
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <rect width="100" height="100" rx="6" fill="#0a0f1a"/>
+        <circle cx="72" cy="28" r="6" fill="#b6ff3b"/>
+        <path fill="#22e5ff" d="M34 40h11v11H34zM34 51h11v11H34zM34 62h11v11H34zM23 62h11v11H23zM12 62h11v11H12z"/>
+      </svg>
+      <button class="play" data-game="snake" aria-label="Play Snake">▶ Play</button>
+    </article>
+
+    <article class="card lime">
+      <h2>Memory Match</h2>
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <rect x="2" y="2" width="45" height="45" rx="5" fill="#1d2a42"/>
+        <rect x="53" y="2" width="45" height="45" rx="5" fill="#b6ff3b"/>
+        <rect x="2" y="53" width="45" height="45" rx="5" fill="#22e5ff"/>
+        <rect x="53" y="53" width="45" height="45" rx="5" fill="#1d2a42"/>
+        <g font-size="22" font-weight="700" text-anchor="middle">
+          <text x="24" y="32" fill="#22e5ff">?</text>
+          <text x="75" y="33" fill="#07131e">★</text>
+          <text x="24" y="83" fill="#07131e">●</text>
+          <text x="75" y="83" fill="#b6ff3b">?</text>
+        </g>
+      </svg>
+      <button class="play" data-game="mem" aria-label="Play Memory">▶ Play</button>
+    </article>
+
+    <article class="card">
+      <h2>Tic-Tac-Toe</h2>
+      <svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke-linecap="round">
+        <path stroke="#36516f" stroke-width="2" d="M34 4v92M66 4v92M4 34h92M4 66h92"/>
+        <g stroke="#22e5ff" stroke-width="5">
+          <circle cx="18" cy="18" r="9"/><circle cx="18" cy="50" r="9"/>
+        </g>
+        <path stroke="#b6ff3b" stroke-width="5" d="M42 10l16 16M58 10L42 26M42 42l16 16M58 42L42 58"/>
+      </svg>
+      <button class="play" data-game="tic" aria-label="Play Tic-Tac-Toe">▶ Play</button>
+    </article>
+  </nav>
+
+  <section class="game" id="snake" aria-labelledby="snake-title">
+    <div class="game-header">
+      <h2 id="snake-title">Snake</h2>
+      <p id="score">Score: 0</p>
+    </div>
+    <p class="hint">Pindutin ang <b>Start</b>. Mag-swipe sa board, gamitin ang arrows, o ang keyboard. Iwasang bumangga!</p>
+    <canvas id="board" width="320" height="320"></canvas>
+    <div class="snake-actions">
+      <button id="startSnake">▶ Start / Restart</button>
+      <div class="pad" aria-label="Snake controls">
+        <span></span><button data-dir="up" aria-label="Move up">▲</button><span></span>
+        <button data-dir="left" aria-label="Move left">◀</button><button data-dir="down" aria-label="Move down">▼</button><button data-dir="right" aria-label="Move right">▶</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="game" id="mem" aria-labelledby="mem-title">
+    <div class="game-header">
+      <h2 id="mem-title">Memory Match</h2>
+      <p id="moves">Moves: 0</p>
+    </div>
+    <p class="hint">Hanapin ang magkaparehang pictures bago maubos ang 60 segundos.</p>
+    <div class="grid" id="memory"></div>
+    <button class="reset" id="resetMem">↻ Restart</button>
+  </section>
+
+  <section class="game" id="tic" aria-labelledby="tic-title">
+    <div class="game-header">
+      <h2 id="tic-title">Tic-Tac-Toe</h2>
+      <p id="status">Your turn (X)</p>
+    </div>
+    <p class="hint">Ikaw si <b>X</b>. Gumawa ng tatlong magkasunod para manalo.</p>
+    <div class="grid" id="ttt"></div>
+    <button class="reset" id="resetTtt">↻ Restart</button>
+  </section>
+  <button class="back" id="back" hidden>← Back to Menu</button>
+  </main>
+
+  <!-- POPUP sa tunga -->
+  <dialog id="popup" aria-labelledby="popupText">
+    <div id="popupEmoji"></div>
+    <h2 id="popupText"></h2>
+    <p id="popupSub"></p>
+    <button id="again">Play Again</button>
+    <button id="toMenu">Menu</button>
+  </dialog>
+
+<script src="animation.js"></script>
+</body>
+</html>

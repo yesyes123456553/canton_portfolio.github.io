@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#cfe9ff">
+  <meta name="description" content="A cheerful cat-catching game for kids. Catch fish and stars with Cloud Kitty!">
+  <title>Cloud Kitty - Cat Catching Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="c" aria-hidden="true"></canvas>
+
+  <main id="menu" class="screen show" aria-labelledby="welcomeTitle">
+    <div class="menu-card">
+      <p class="welcome-label">A happy little game</p>
+      <h1 class="title" id="welcomeTitle">Cloud Kitty</h1>
+      <p class="subtitle">Catch yummy treats with your kitty!</p>
+
+      <div class="kitty-preview-wrap">
+        <svg id="kittyPreview" class="kitty-preview" data-color="orange" viewBox="0 0 200 160" role="img" aria-label="Orange kitty ready to catch treats">
+          <circle class="preview-cloud" cx="30" cy="36" r="13"></circle>
+          <circle class="preview-cloud" cx="44" cy="31" r="17"></circle>
+          <circle class="preview-cloud" cx="59" cy="37" r="12"></circle>
+          <path class="preview-star" d="m161 20 4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z"></path>
+          <path class="preview-ear preview-fur" d="M56 70 61 28l33 31M144 70l-5-42-33 31"></path>
+          <path class="preview-inner-ear" d="m67 57 3-17 13 13m37 4-3-17-13 13"></path>
+          <circle class="preview-fur" cx="100" cy="79" r="47"></circle>
+          <path class="preview-stripe" d="M91 39v12m9-14v12m9-10v12"></path>
+          <ellipse class="preview-cheek" cx="76" cy="83" rx="9" ry="6"></ellipse>
+          <ellipse class="preview-cheek" cx="124" cy="83" rx="9" ry="6"></ellipse>
+          <ellipse class="preview-eye" cx="84" cy="72" rx="4" ry="6"></ellipse>
+          <ellipse class="preview-eye" cx="116" cy="72" rx="4" ry="6"></ellipse>
+          <path class="preview-nose" d="m96 83 8 0-4 5z"></path>
+          <path class="preview-mouth" d="M100 88v4m0 0q-6 7-11 0m11 0q6 7 11 0"></path>
+          <path class="preview-whiskers" d="m71 86-19-3m20 9-18 3m75-9 19-3m-20 9 18 3"></path>
+          <path class="preview-basket" d="M55 121h90l-8 25H63z"></path>
+          <path class="preview-basket-line" d="m77 123 4 20m18-20v20m18-20-4 20M52 121h96"></path>
+        </svg>
+        <p class="preview-caption">Your <strong id="kittyPreviewName">orange</strong> kitty is ready!</p>
+      </div>
+
+      <section class="about-box" aria-labelledby="howTitle">
+        <h2 id="howTitle">How to play</h2>
+        <ul class="howto-list">
+          <li>Move left and right with your mouse, finger, or arrow keys.</li>
+          <li>Catch fish and stars to earn points.</li>
+          <li>Catch hearts for an extra life and clocks for more time.</li>
+          <li>Watch out for rainy clouds!</li>
+        </ul>
+        <p class="game-tip">You have 3 hearts. The game lasts 60 seconds, and you can pause any time.</p>
+      </section>
+
+      <section class="color-picker" aria-labelledby="colorTitle">
+        <h2 id="colorTitle">Pick your kitty's color</h2>
+        <div class="color-options">
+          <button class="color-choice" data-color="black" type="button" aria-pressed="false"><span class="color-circle black" aria-hidden="true"></span>Black</button>
+          <button class="color-choice" data-color="white" type="button" aria-pressed="false"><span class="color-circle white" aria-hidden="true"></span>White</button>
+          <button class="color-choice selected" data-color="orange" type="button" aria-pressed="true"><span class="color-circle orange" aria-hidden="true"></span>Orange</button>
+          <button class="color-choice" data-color="grey" type="button" aria-pressed="false"><span class="color-circle grey" aria-hidden="true"></span>Gray</button>
+        </div>
+      </section>
+
+      <button id="playBtn" class="play-btn" type="button">Let's Play! <span aria-hidden="true">🐾</span></button>
+      <p class="music-tip">Music starts when you choose a kitty or press Play.</p>
+      <p class="best-line">Best score: <span id="bestScore">0</span></p>
+      <a class="exit-link welcome-exit" href="../index.html">🏠 Back to Portfolio</a>
+    </div>
+  </main>
+
+  <div id="hud" aria-label="Game status">
+    <div class="pill" id="scorePill" aria-label="Score">⭐ 0</div>
+    <div class="pill" id="timerPill" aria-label="Time left">⏱ 60s</div>
+    <div class="pill" id="livesPill" aria-label="Lives">💗💗💗</div>
+    <button id="pauseBtn" class="pill hud-button" type="button" aria-label="Pause game">⏸ Pause</button>
+    <a class="pill hud-button exit-hud" href="../index.html">🏠 Exit</a>
+  </div>
+
+  <section id="pauseScreen" class="screen pause-screen" aria-labelledby="pauseTitle" aria-modal="true" role="dialog">
+    <div class="menu-card">
+      <p class="welcome-label">Take a little break</p>
+      <h1 class="title" id="pauseTitle">Game Paused</h1>
+      <p class="subtitle">Your kitty will wait right here!</p>
+      <button id="resumeBtn" class="play-btn" type="button">▶ Keep Playing</button>
+      <button id="pauseMenuBtn" class="secondary-btn" type="button">Back to Welcome</button>
+      <a class="exit-link" href="../index.html">🏠 Exit to Portfolio</a>
+    </div>
+  </section>
+
+  <div id="combo" aria-live="polite"></div>
+  <div id="winFlash" aria-live="polite"></div>
+
+  <section id="gameover" class="screen" aria-labelledby="resultTitle" aria-modal="true" role="dialog">
+    <div class="menu-card">
+      <h1 class="title" id="resultTitle">Game Over!</h1>
+      <p class="subtitle" id="resultSubtitle">Good try, little player!</p>
+      <div class="big-score" id="finalScore">0</div>
+      <p class="tiny">points collected</p>
+      <button id="replayBtn" class="play-btn" type="button">Play Again 🐾</button>
+      <button id="menuBtn" class="secondary-btn" type="button">Back to Welcome</button>
+      <a class="exit-link" href="../index.html">🏠 Exit to Portfolio</a>
+      <p class="best-line">Best score: <span id="bestScore2">0</span></p>
+    </div>
+  </section>
+
+  <button id="musicBtn" type="button" aria-label="Toggle background music" aria-pressed="true">🎵 Music: On</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

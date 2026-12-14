@@ -1,0 +1,108 @@
+:root{
+  --bg:#09111f;--panel:#111c2e;--panel-2:#16243a;--cyan:#22e5ff;
+  --lime:#b6ff3b;--text:#eaf7ff;--muted:#9ab0c7;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none !important}
+body{
+  min-height:100vh;background:radial-gradient(circle at top,#182943 0,var(--bg) 42%);
+  color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;
+  padding:32px 16px;
+}
+.app{width:min(760px,100%);margin:auto}
+header{text-align:center;margin-bottom:22px}
+h1{color:var(--text);font-size:clamp(1.8rem,7vw,2.8rem);letter-spacing:-.03em}
+.subtitle{color:var(--muted);margin-top:4px}
+p{color:var(--lime);margin:10px 0}
+button{
+  background:var(--panel-2);color:var(--cyan);border:1px solid #36516f;
+  border-radius:10px;padding:10px 14px;cursor:pointer;font-size:1rem;
+  transition:.16s ease;
+}
+button:hover{border-color:var(--cyan);transform:translateY(-1px)}
+button:focus-visible{outline:3px solid rgba(34,229,255,.35);outline-offset:3px}
+
+/* MENU CARDS */
+.menu{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:18px;
+  border:2px solid var(--cyan);border-radius:18px;background:rgba(17,28,46,.6);
+}
+.card{
+  display:flex;flex-direction:column;align-items:center;gap:14px;padding:14px 10px;
+  background:var(--panel);border:1px solid #263953;border-radius:14px;
+}
+.card h2{color:var(--cyan);font-size:.95rem;text-transform:uppercase}
+.card svg{width:100%;max-width:130px;aspect-ratio:1}
+.card .play{
+  width:100%;background:var(--cyan);color:#07131e;border:0;
+  font-size:.82rem;font-weight:800;text-transform:uppercase;
+}
+.card.lime h2{color:var(--lime)}
+.card.lime .play{background:var(--lime)}
+.play:hover{filter:brightness(1.12)}
+.back{display:block;margin:14px auto 0}
+
+/* GAMES */
+.game{
+  display:none;background:rgba(17,28,46,.92);border:1px solid #263953;
+  border-radius:18px;padding:20px;margin:0 auto;box-shadow:0 18px 50px rgba(0,0,0,.25);
+}
+.game.show{display:block}
+.game-header{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  max-width:520px;margin:0 auto 12px;
+}
+.game-header h2{font-size:1.15rem}
+.game-header p{margin:0}
+canvas{
+  display:block;width:min(100%,360px);aspect-ratio:1;background:#0d1727;
+  border:2px solid var(--lime);border-radius:12px;margin:0 auto;
+}
+.snake-actions{max-width:360px;margin:12px auto 0}
+#startSnake{width:100%;font-weight:700}
+.pad{
+  display:grid;grid-template-columns:repeat(3,62px);gap:7px;
+  justify-content:center;margin-top:10px;
+}
+.pad button{height:62px;font-size:1.35rem}
+.pad button:hover{background:var(--cyan);color:#07131e}
+.grid{display:grid;gap:8px;width:min(100%,360px);margin:12px auto}
+#memory{grid-template-columns:repeat(4,1fr)}
+#ttt{grid-template-columns:repeat(3,1fr)}
+.grid button{aspect-ratio:1;font-size:clamp(1.4rem,7vw,2.2rem);padding:0}
+#memory button:hover,#ttt button:hover{background:#263b59;color:var(--text)}
+.reset{display:block;width:min(100%,360px);margin:12px auto 0}
+
+@media (max-width:600px){
+  body{padding:18px 10px}
+  .menu{grid-template-columns:1fr;padding:12px}
+  .game{padding:14px 10px}
+}
+#music{margin-top:10px;font-size:.85rem;padding:6px 12px}
+
+/* POPUP */
+#popup{
+  position:fixed;inset:0;margin:auto;width:min(340px,90vw);height:fit-content;
+  padding:24px 18px;text-align:center;background:var(--panel);color:var(--text);
+  border:2px solid var(--cyan);border-radius:18px;
+}
+#popup::backdrop{background:rgba(3,8,16,.75)}
+#popup button{margin:6px 4px 0}
+#popupEmoji{font-size:4.5rem;line-height:1.2}
+#popup.lost[open]{animation:shake .12s linear 10}
+#popup.lost #popupEmoji{animation:giggle .25s ease-in-out 6}
+@keyframes shake{25%{transform:translateX(-10px)}75%{transform:translateX(10px)}}
+@keyframes giggle{50%{transform:rotate(-12deg) scale(1.15)}}
+
+/* USER FRIENDLY */
+button{touch-action:manipulation;min-height:44px}
+.hint{max-width:420px;margin:0 auto 12px}
+.menu{grid-template-columns:repeat(3,1fr)}
+.card h2{text-align:center}
+.card .play{font-size:1rem}
+#board{touch-action:none}
+.back{font-weight:700}
+@media (max-width:600px){
+  .menu{grid-template-columns:1fr;gap:10px;padding:10px}
+  h1{font-size:1.6rem}
+}
