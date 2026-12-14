@@ -916,6 +916,7 @@ h1, h2, h3 {
 }
 
 .edu-media-box {
+    display: block;
     width: 100%;
     aspect-ratio: 16 / 9;
     overflow: hidden;
