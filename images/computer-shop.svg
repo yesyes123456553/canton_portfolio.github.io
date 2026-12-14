@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title description">
+  <title id="title">Computer Shop Website</title>
+  <desc id="description">A desktop computer, laptop, and accessories displayed in a modern tech shop.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10182d"/>
+      <stop offset="1" stop-color="#17445a"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b4264"/>
+      <stop offset="1" stop-color="#22a9b5"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#020713" flood-opacity=".4"/>
+    </filter>
+  </defs>
+  <rect width="960" height="540" fill="url(#background)"/>
+  <circle cx="811" cy="87" r="146" fill="#1e6d80" opacity=".35"/>
+  <circle cx="119" cy="439" r="165" fill="#3b2b83" opacity=".34"/>
+  <path d="M0 454q207-63 454-4t506-12v102H0z" fill="#0c1427" opacity=".72"/>
+
+  <g fill="none" stroke="#56e0d0" stroke-linecap="round" opacity=".55">
+    <path d="M84 133h134M151 99v68" stroke-width="4"/>
+    <path d="M793 191h91M838 146v91" stroke-width="4"/>
+    <path d="m753 344 7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z" fill="#56e0d0" stroke="none"/>
+  </g>
+
+  <text x="480" y="74" fill="#f6fbff" font-family="Arial, sans-serif" font-size="36" font-weight="800" text-anchor="middle" letter-spacing="4">TECH STORE</text>
+  <text x="480" y="106" fill="#92dce3" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="5">COMPUTERS  |  ACCESSORIES</text>
+
+  <g filter="url(#shadow)">
+    <rect x="304" y="139" width="370" height="247" rx="18" fill="#222d44" stroke="#7ee9e1" stroke-width="5"/>
+    <rect x="322" y="157" width="334" height="208" rx="8" fill="url(#screen)"/>
+    <rect x="342" y="177" width="294" height="34" rx="7" fill="#f3fbff" opacity=".95"/>
+    <circle cx="359" cy="194" r="7" fill="#70cdbd"/>
+    <rect x="380" y="189" width="132" height="10" rx="5" fill="#a9c5d1"/>
+    <circle cx="613" cy="194" r="8" fill="#ffcf6b"/>
+
+    <rect x="343" y="229" width="126" height="115" rx="10" fill="#effaff"/>
+    <rect x="358" y="244" width="96" height="60" rx="7" fill="#263954"/>
+    <rect x="365" y="251" width="82" height="45" rx="4" fill="#61d6d2"/>
+    <path d="M371 284h67M378 276h50M386 268h34" stroke="#defbff" stroke-width="4" stroke-linecap="round"/>
+    <rect x="358" y="314" width="78" height="8" rx="4" fill="#8298ad"/>
+    <rect x="358" y="328" width="52" height="7" rx="3" fill="#b2c4d2"/>
+
+    <rect x="485" y="229" width="135" height="115" rx="10" fill="#effaff"/>
+    <rect x="500" y="244" width="105" height="61" rx="7" fill="#e8f2f7"/>
+    <path d="M512 291v-21h17v21m6 0v-32h17v32m6 0v-42h17v42m6 0v-16h17v16" fill="#358aa0"/>
+    <rect x="500" y="314" width="82" height="8" rx="4" fill="#8298ad"/>
+    <rect x="500" y="328" width="58" height="7" rx="3" fill="#b2c4d2"/>
+
+    <path d="M453 386h72l17 42H436z" fill="#a6c1d0"/>
+    <rect x="405" y="425" width="166" height="13" rx="7" fill="#d2e3eb"/>
+  </g>
+
+  <g transform="translate(117 295)" filter="url(#shadow)">
+    <path d="M8 11q0-12 13-12h175q13 0 13 12v110H8z" fill="#25324a" stroke="#8be7e0" stroke-width="4"/>
+    <rect x="20" y="12" width="177" height="91" rx="5" fill="#58c5d2"/>
+    <path d="M0 121h217l34 45q5 8-7 8H-27q-12 0-7-8z" fill="#bdcfdd"/>
+    <path d="M43 137h130M56 148h104" stroke="#7a90a4" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="108" cy="58" r="23" fill="#e6fbff" opacity=".88"/>
+    <path d="m99 58 7 7 14-16" fill="none" stroke="#258a9c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g transform="translate(743 279)" filter="url(#shadow)">
+    <path d="M20 24h24l21 112q3 12 16 12h92" fill="none" stroke="#e3f2f7" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M50 54h155l-16 64H68z" fill="#42c4c6" stroke="#e3f2f7" stroke-width="8" stroke-linejoin="round"/>
+    <circle cx="92" cy="165" r="13" fill="#e3f2f7"/>
+    <circle cx="165" cy="165" r="13" fill="#e3f2f7"/>
+    <circle cx="91" cy="165" r="5" fill="#25324a"/>
+    <circle cx="165" cy="165" r="5" fill="#25324a"/>
+    <path d="M88 77h75m-68 20h60" stroke="#d7fbf9" stroke-width="7" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(505 482)" fill="#6be2d5">
+    <circle cx="-36" cy="0" r="6"/>
+    <circle cx="0" cy="0" r="6"/>
+    <circle cx="36" cy="0" r="6"/>
+  </g>
+</svg>

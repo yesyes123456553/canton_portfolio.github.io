@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title description">
+  <title id="title">Kids Creative Corner</title>
+  <desc id="description">A colorful open art book with a rainbow, crayons, and a paint palette.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe4ee"/>
+      <stop offset="1" stop-color="#d9f6f2"/>
+    </linearGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffefb"/>
+      <stop offset="1" stop-color="#fff4d9"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#795b88" flood-opacity=".2"/>
+    </filter>
+  </defs>
+  <rect width="960" height="540" fill="url(#background)"/>
+  <circle cx="106" cy="107" r="72" fill="#ffd66b" opacity=".8"/>
+  <circle cx="852" cy="96" r="112" fill="#f7b7da" opacity=".7"/>
+  <path d="M0 416c150-67 263-25 388 22s268 53 572-44v146H0z" fill="#b9e8d8"/>
+
+  <g fill="#fff" opacity=".88">
+    <path d="m174 91 10 21 24 3-17 16 4 24-21-11-21 11 4-24-17-16 24-3z"/>
+    <path d="m799 212 8 17 19 3-14 13 3 19-16-9-17 9 3-19-14-13 19-3z"/>
+  </g>
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-width="8" opacity=".9">
+    <path d="M84 244h42m-21-21v42"/>
+    <path d="M842 359h38m-19-19v38"/>
+  </g>
+
+  <text x="480" y="77" fill="#68458d" font-family="Arial, sans-serif" font-size="35" font-weight="800" text-anchor="middle" letter-spacing="3">LET'S CREATE!</text>
+  <text x="480" y="108" fill="#588b81" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="4">DRAW  |  PAINT  |  IMAGINE</text>
+
+  <g filter="url(#shadow)">
+    <path d="M183 170q143-28 297 12v246q-153-40-297-8z" fill="url(#page)" stroke="#d8c8ed" stroke-width="5"/>
+    <path d="M480 182q153-40 297-12v250q-144-32-297 8z" fill="#fffdf8" stroke="#d8c8ed" stroke-width="5"/>
+    <path d="M480 183v245" stroke="#d8c8ed" stroke-width="5"/>
+  </g>
+
+  <g transform="translate(331 286)">
+    <path d="M-91 48a91 91 0 0 1 182 0" fill="none" stroke="#ff6f91" stroke-width="24" stroke-linecap="round"/>
+    <path d="M-65 48a65 65 0 0 1 130 0" fill="none" stroke="#ffbd59" stroke-width="22" stroke-linecap="round"/>
+    <path d="M-39 48a39 39 0 0 1 78 0" fill="none" stroke="#64c8a4" stroke-width="20" stroke-linecap="round"/>
+    <path d="M-13 48a13 13 0 0 1 26 0" fill="none" stroke="#6b9cf5" stroke-width="18" stroke-linecap="round"/>
+    <circle cx="-108" cy="-12" r="18" fill="#ffd45c"/>
+    <path d="m-108-38 6 18 18 6-18 6-6 18-6-18-18-6 18-6z" fill="#ffd45c"/>
+  </g>
+
+  <g transform="translate(626 284)">
+    <path d="M-72-16q72-80 144 0v117q-72 28-144 0z" fill="#ffe2a8"/>
+    <path d="M-72-16q72 34 144 0" fill="none" stroke="#edb85c" stroke-width="6"/>
+    <circle cx="-38" cy="25" r="12" fill="#ff7895"/>
+    <circle cx="0" cy="41" r="12" fill="#65c7a2"/>
+    <circle cx="38" cy="25" r="12" fill="#6d9df4"/>
+    <path d="M-24 75q24-22 48 0" fill="none" stroke="#d3934c" stroke-linecap="round" stroke-width="6"/>
+    <path d="m-21-49 57-104 18 10-57 104z" fill="#fd799a"/>
+    <path d="m36-153 16-28 2 38z" fill="#f1c99b"/>
+    <path d="m52-181 6-11 0 16z" fill="#4a3e55"/>
+    <path d="m-12-33 18 10" stroke="#c54f78" stroke-width="5"/>
+  </g>
+
+  <g transform="translate(133 371) rotate(-17)">
+    <rect x="0" y="0" width="38" height="148" rx="8" fill="#ff7592"/>
+    <path d="M0 18h38M9 34v98m20-98v98" stroke="#ffe8ef" stroke-width="5" opacity=".85"/>
+    <path d="m0 0 19-30L38 0z" fill="#ffd06a"/>
+    <path d="m14-22 5-8 5 8" fill="#604c71"/>
+  </g>
+  <g transform="translate(819 377) rotate(16)">
+    <rect x="0" y="0" width="36" height="137" rx="8" fill="#62c8aa"/>
+    <path d="M0 18h36M9 33v91m18-91v91" stroke="#e8fff6" stroke-width="5" opacity=".9"/>
+    <path d="m0 0 18-28L36 0z" fill="#ffd06a"/>
+    <path d="m13-20 5-8 5 8" fill="#604c71"/>
+  </g>
+
+  <g transform="translate(480 463)">
+    <ellipse cx="0" cy="0" rx="120" ry="25" fill="#fff" opacity=".75"/>
+    <circle cx="-60" cy="-3" r="13" fill="#ff7895"/>
+    <circle cx="-20" cy="-10" r="13" fill="#ffd45c"/>
+    <circle cx="20" cy="-10" r="13" fill="#63c7a3"/>
+    <circle cx="60" cy="-3" r="13" fill="#709cf0"/>
+  </g>
+</svg>

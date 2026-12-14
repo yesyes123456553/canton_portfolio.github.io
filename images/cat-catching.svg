@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title description">
+  <title id="title">Cloud Kitty cat-catching game</title>
+  <desc id="description">A smiling orange kitty catches a pink fish and golden stars in a basket beneath a blue sky.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9e8ff"/>
+      <stop offset="1" stop-color="#effaff"/>
+    </linearGradient>
+    <linearGradient id="basket" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0bd72"/>
+      <stop offset="1" stop-color="#bd783b"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <circle cx="520" cy="70" r="40" fill="#fff2b8"/>
+  <g fill="#fff" opacity=".92">
+    <circle cx="70" cy="68" r="24"/>
+    <circle cx="98" cy="56" r="34"/>
+    <circle cx="128" cy="70" r="24"/>
+    <circle cx="484" cy="153" r="18"/>
+    <circle cx="510" cy="144" r="26"/>
+    <circle cx="537" cy="155" r="18"/>
+  </g>
+  <g fill="#ffd76e">
+    <path d="m467 176 12 24 27 4-20 19 5 27-24-13-24 13 5-27-20-19 27-4z"/>
+    <path d="m181 93 9 18 20 3-14 14 3 20-18-10-18 10 3-20-14-14 20-3z"/>
+  </g>
+  <g transform="translate(320 171)">
+    <path d="m-74-15 13-82 53 51m53 31-13-82-53 51" fill="#b96825" stroke="#b96825" stroke-linejoin="round" stroke-width="6"/>
+    <path d="m-62-29 8-53 34 36m40 17-8-53-34 36" fill="#f5a2a0"/>
+    <circle r="72" fill="#ed913b"/>
+    <path d="M-15-64v22m15-26v22m15-19v22" fill="none" stroke="#b96825" stroke-linecap="round" stroke-width="5"/>
+    <ellipse cx="-36" cy="2" rx="9" ry="6" fill="#ff9aab"/>
+    <ellipse cx="36" cy="2" rx="9" ry="6" fill="#ff9aab"/>
+    <ellipse cx="-24" cy="-16" rx="4" ry="7" fill="#49352e"/>
+    <ellipse cx="24" cy="-16" rx="4" ry="7" fill="#49352e"/>
+    <path d="m-6 7 12 0-6 7z" fill="#d96d78"/>
+    <path d="M0 14v5m0 0q-8 9-15 0m15 0q8 9 15 0M-40 12l-26-5m26 15-24 5m89-15 26-5m-26 15 24 5" fill="none" stroke="#49352e" stroke-linecap="round" stroke-width="3"/>
+  </g>
+  <g transform="translate(320 279)">
+    <path d="M-96-15h192l-12 59h-168z" fill="url(#basket)"/>
+    <path d="M-110-17h220M-58-12l8 48M0-12v48M58-12l-8 48" fill="none" stroke="#986032" stroke-linecap="round" stroke-width="6"/>
+    <path d="M-72-25q72-62 144 0" fill="none" stroke="#986032" stroke-width="8"/>
+  </g>
+  <g transform="translate(143 245) rotate(-14)">
+    <path d="M-20 0-48-21l7 27-7 27z" fill="#f06f9a"/>
+    <ellipse rx="28" ry="19" fill="#ff8fa3"/>
+    <circle cx="13" cy="-4" r="3" fill="#49352e"/>
+  </g>
+</svg>

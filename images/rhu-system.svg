@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081721"/>
+      <stop offset=".55" stop-color="#102735"/>
+      <stop offset="1" stop-color="#153d48"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#182e3b"/>
+      <stop offset="1" stop-color="#10212d"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22e6ff"/>
+      <stop offset="1" stop-color="#c6ff3f"/>
+    </linearGradient>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="960" height="540" fill="url(#background)"/>
+  <circle cx="756" cy="247" r="205" fill="#22e6ff" opacity=".055"/>
+  <circle cx="756" cy="247" r="144" fill="none" stroke="#22e6ff" stroke-opacity=".12" stroke-width="1.5"/>
+  <circle cx="756" cy="247" r="182" fill="none" stroke="#c6ff3f" stroke-opacity=".1" stroke-width="1.5" stroke-dasharray="4 12"/>
+  <path d="M0 432C170 366 263 505 435 435s261-55 525 8v97H0Z" fill="#07131c" opacity=".55"/>
+
+  <g fill="#c6ff3f" opacity=".72">
+    <circle cx="76" cy="78" r="3"/>
+    <circle cx="117" cy="109" r="2"/>
+    <circle cx="407" cy="85" r="3"/>
+    <circle cx="874" cy="94" r="3"/>
+    <circle cx="896" cy="384" r="2"/>
+    <circle cx="542" cy="472" r="3"/>
+  </g>
+  <g stroke="#22e6ff" stroke-opacity=".2" stroke-width="1">
+    <path d="M76 78h96l33 33h78"/>
+    <path d="M407 85h78l30 30"/>
+    <path d="M874 94h-53l-27 27"/>
+    <path d="M896 384h-77l-30-30"/>
+  </g>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="58" y="58" width="48" height="48" rx="14" fill="#22e6ff" fill-opacity=".12" stroke="#22e6ff" stroke-opacity=".55"/>
+    <path d="M82 68v28M68 82h28" stroke="#22e6ff" stroke-width="6" stroke-linecap="round"/>
+    <text x="122" y="78" fill="#c6ff3f" font-size="13" font-weight="700" letter-spacing="3">RHU MATANAO</text>
+    <text x="122" y="100" fill="#8ea8b5" font-size="12" letter-spacing="2">COMMUNITY HEALTH</text>
+
+    <text x="58" y="214" fill="#f5f8fb" font-size="38" font-weight="700">Health,</text>
+    <text x="58" y="260" fill="#f5f8fb" font-size="38" font-weight="700">connected.</text>
+    <rect x="60" y="285" width="68" height="4" rx="2" fill="url(#glow)"/>
+    <text x="58" y="323" fill="#c9d2dd" font-size="16">A digital hub for better</text>
+    <text x="58" y="348" fill="#c9d2dd" font-size="16">community care.</text>
+    <text x="58" y="405" fill="#22e6ff" font-size="11" font-weight="700" letter-spacing="2">PATIENTS  •  RECORDS  •  CARE</text>
+  </g>
+
+  <g transform="translate(612 104)">
+    <circle cx="147" cy="139" r="106" fill="#22e6ff" opacity=".09" filter="url(#softGlow)"/>
+    <path d="M46 83V51a13 13 0 0 1 13-13h116a13 13 0 0 1 13 13v132H46Z" fill="url(#card)" stroke="#22e6ff" stroke-opacity=".45" stroke-width="2"/>
+    <path d="M34 183h166v18H34z" rx="8" fill="#203d4a"/>
+    <path d="M34 183h166" stroke="#22e6ff" stroke-opacity=".55" stroke-width="2"/>
+
+    <rect x="67" y="64" width="100" height="68" rx="8" fill="#0b1c26" stroke="#3b5965"/>
+    <path d="M81 99h17l8-17 13 37 12-24 8 9h15" fill="none" stroke="url(#glow)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="83" cy="151" r="5" fill="#c6ff3f"/>
+    <path d="M96 148h66M96 158h48" stroke="#8ea8b5" stroke-width="4" stroke-linecap="round" opacity=".65"/>
+
+    <g transform="translate(133 136)">
+      <rect x="0" y="0" width="137" height="178" rx="14" fill="#172c38" stroke="#22e6ff" stroke-opacity=".65" stroke-width="2"/>
+      <rect x="17" y="18" width="38" height="38" rx="11" fill="#22e6ff" fill-opacity=".15"/>
+      <circle cx="36" cy="31" r="7" fill="#22e6ff"/>
+      <path d="M23 49c2-9 24-9 26 0" fill="#22e6ff"/>
+      <path d="M67 28h51M67 43h38" stroke="#8ea8b5" stroke-width="5" stroke-linecap="round"/>
+      <path d="M18 76h101" stroke="#36515d" stroke-width="2"/>
+      <circle cx="27" cy="99" r="8" fill="#c6ff3f" fill-opacity=".2" stroke="#c6ff3f"/>
+      <path d="m23 99 3 3 6-7" fill="none" stroke="#c6ff3f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M45 96h68M45 108h50" stroke="#8ea8b5" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="27" cy="137" r="8" fill="#22e6ff" fill-opacity=".2" stroke="#22e6ff"/>
+      <path d="M45 134h68M45 146h50" stroke="#8ea8b5" stroke-width="4" stroke-linecap="round"/>
+      <rect x="18" y="158" width="101" height="7" rx="3.5" fill="#22e6ff" opacity=".35"/>
+    </g>
+
+    <g transform="translate(20 228)">
+      <circle cx="0" cy="0" r="25" fill="#c6ff3f" fill-opacity=".12" stroke="#c6ff3f" stroke-opacity=".7"/>
+      <circle cx="0" cy="-7" r="7" fill="#c6ff3f"/>
+      <path d="M-14 14c2-17 26-17 28 0" fill="#c6ff3f"/>
+      <circle cx="0" cy="0" r="34" fill="none" stroke="#c6ff3f" stroke-opacity=".22" stroke-dasharray="3 7"/>
+    </g>
+    <path d="M55 231h52l15-14h28" fill="none" stroke="#c6ff3f" stroke-opacity=".55" stroke-width="2"/>
+    <circle cx="150" cy="217" r="4" fill="#c6ff3f"/>
+  </g>
+
+  <rect x="58" y="470" width="844" height="1" fill="#8ea8b5" opacity=".18"/>
+  <text x="58" y="498" fill="#8ea8b5" font-family="Arial, sans-serif" font-size="11" letter-spacing="1.5">RURAL HEALTH UNIT  ·  MATANAO, DAVAO DEL SUR</text>
+</svg>
